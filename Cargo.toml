@@ -96,7 +96,7 @@ dactyl = "0.14.*"
 fyi_msg = "2.8.*"
 jxl-image-rs-integration = "0.8.*"
 trimothy = "0.10.*"
-walkdir = "2.5.*"
+walkdir = "3.1.*"
 
 [dependencies.blake3]
 version = "1.8.*"

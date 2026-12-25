@@ -1,6 +1,6 @@
 [package]
 name = "pxsum"
-version = "0.9.1"
+version = "0.9.2"
 license = "WTFPL"
 authors = ["Josh Stoik <josh@blobfolio.com>"]
 edition = "2024"
@@ -96,14 +96,14 @@ dactyl = "0.14.*"
 fyi_msg = "2.8.*"
 jxl-image-rs-integration = "0.8.*"
 trimothy = "0.10.*"
-walkdir = "2.5.*"
+walkdir = "3.1.*"
 
 [dependencies.blake3]
 version = "1.8.*"
 default-features = false
 
 [dependencies.const-hex]
-version = "1.19.*"
+version = "1.20.*"
 default-features = false
 
 [dependencies.flume]
